@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lecture to Text</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Lecture to Text</h1>
+  <p class="sub">Record a lecture and read it as notes you can edit, copy and save.</p>
+
+  <div class="bar">
+    <button id="rec" aria-pressed="false"><span class="dot"></span><span id="recl">Start lecture</span></button>
+    <select id="lang" aria-label="Spoken language">
+      <option value="en-NG">English (Nigeria)</option>
+      <option value="en-US">English (US)</option>
+      <option value="en-GB">English (UK)</option>
+      <option value="fr-FR">French</option>
+    </select>
+    <button id="theme" aria-label="Switch light or dark">Light/Dark</button>
+  </div>
+
+  <div id="status" role="status" aria-live="polite"></div>
+
+  <div class="sheet" id="sheet" aria-label="Transcript"></div>
+
+  <div class="row">
+    <input id="title" placeholder="Lecture title, e.g. Digital Signal Processing" aria-label="Lecture title">
+  </div>
+  <div class="row">
+    <button id="copy">Copy text</button>
+    <button id="dl">Save as .txt</button>
+    <button id="clear">Clear</button>
+  </div>
+
+  <p class="hint">Tap any paragraph to fix mistakes. Keep the phone near the speaker, and keep this page open and the screen on while recording.</p>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
